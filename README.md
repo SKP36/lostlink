@@ -240,8 +240,3 @@ The initial MERN architecture and full-stack implementation of LostLink were sca
    - *Independent verification:* *(executed `npm test` and verified all assertions pass)*
    - *Outcome:* *(fill in)*
 
----
-
-## Screenshots & Demo
-
-*(Add screenshots of the Home Page, Browse/Search, Report Form with Photo Upload, Smart Match Suggestions breakdown, Notification Bell, and Admin Approval Panel after running locally.)*
