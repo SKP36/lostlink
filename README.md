@@ -116,7 +116,7 @@ lostlink/
 ### 1. Install dependencies
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/SKP36/lostlink.git
 cd lostlink
 npm run install:all
 ```
